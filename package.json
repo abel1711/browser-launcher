@@ -1,0 +1,20 @@
+{
+  "name": "browser-launcher",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "browsers": "tsx src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "playwright": "^1.62.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}
